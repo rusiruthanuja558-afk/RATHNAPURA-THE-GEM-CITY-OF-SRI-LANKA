@@ -1,0 +1,6 @@
+{
+  "name": "RATHNAPURA – The Gem City of Sri Lanka",
+  "description": "A luxury bilingual tourism and digital city guide to Ratnapura and the Sabaragamuwa District, featuring gemstones, heritage, waterfalls, wildlife, interactive maps, and travel guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
